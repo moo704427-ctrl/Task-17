@@ -1,6 +1,4 @@
-import FilterBtns from "./components/FilterBtns";
 import FormInputs from "./components/FormInputs";
-import TasksTable from "./components/TasksTable";
 
 export default function App() {
     return (
@@ -10,8 +8,6 @@ export default function App() {
                     <h1 className="text-center mb-5 max-[480px]:text-[22px]">Task Manager</h1>
 
                     <FormInputs />
-                    <FilterBtns />
-                    <TasksTable />
                 </div>
             </div>
         </>
